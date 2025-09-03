@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerminalChat", "TerminalChat\TerminalChat.csproj", "{BDB484EF-3F21-4FDE-A922-4DE2C257A5CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDB484EF-3F21-4FDE-A922-4DE2C257A5CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDB484EF-3F21-4FDE-A922-4DE2C257A5CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDB484EF-3F21-4FDE-A922-4DE2C257A5CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDB484EF-3F21-4FDE-A922-4DE2C257A5CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C335733-2587-496F-ABD4-9491B9332041}
+	EndGlobalSection
+EndGlobal
